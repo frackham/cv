@@ -19,6 +19,16 @@
     - [ ] targeted cvs to github repo
       - [ ] LIST HERE
   - [ ] all hat-in-rings as-is
+- [ ] Claude skills
+  - [ ] cover letter skill — draft a targeted cover letter from a JD (base: `base covering letter`, output to `cover_letters/`)
+  - [ ] application helper skill — point it at a JD/application; prepares a targeted CV + cover letter with notes, using the child skills (CV skill, cover letter skill)
+
+## Touchpoints
+
+- BNY Careers (Oracle candidate portal): https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/my-profile
+  - Director, Engineering – AI-Ready Hands-On Leader (Manchester, req 82688) — Application Received, applied 28/11/2026
+  - Vice President, Full-Stack Engineer (Manchester, req 79170) — Application Received, applied 28/11/2026
+- hackajob: https://user.hackajob.com/apply
 
 
 -------------------
