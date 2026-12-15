@@ -18,6 +18,7 @@
   - [ ] identify high likeliness+high fit
     - [ ] targeted cvs to github repo
       - [ ] LIST HERE
+      - [ ] Ashby – Engineering Manager (UK): `applications/Ashby – Engineering Manager (UK)/` + cover letter (drafted 15/12/2026, placeholders to fill)
   - [ ] all hat-in-rings as-is
 - [ ] Claude skills
   - [ ] cover letter skill — draft a targeted cover letter from a JD (base: `base covering letter`, output to `cover_letters/`)
